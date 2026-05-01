@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri May 01 15:49:02 MSK 2026
+https\://repo.spring.io/snapshot/.error=
+https\://repo.spring.io/milestone/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1777639742168
+https\://repo.spring.io/milestone/.lastUpdated=1777639742105
+https\://repo.spring.io/snapshot/.lastUpdated=1777639741958
